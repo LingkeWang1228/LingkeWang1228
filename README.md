@@ -31,6 +31,7 @@ I visited ETH Zurich from June to August 2026, hosted by Prof. Benedikt Soja and
 
 - [ERA5 integrated water vapour correction](https://github.com/LingkeWang1228/era5-water-vapor-correction) — CatBoost code, a synthetic inference example and links to observational and reanalysis inputs.
 - [Upper Rhine Graben IWV reconstruction](https://github.com/LingkeWang1228/regional-iwv-reconstruction) — Open-access paper, MATLAB preprocessing and an archived station-level SVR experiment.
+- [Satellite comparison of GM-LSTM water vapour estimates](https://github.com/LingkeWang1228/probabilistic-iwv-modeling) — Downstream MODIS and Fengyun analysis using precomputed fields, with a synthetic quick start.
 
 ## Technical expertise
 
