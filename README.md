@@ -30,7 +30,7 @@ I visited ETH Zurich from June to August 2026, hosted by Prof. Benedikt Soja and
 ## Research software and data
 
 - [ERA5 integrated water vapour correction](https://github.com/LingkeWang1228/era5-water-vapor-correction) — CatBoost code, a synthetic inference example and links to observational and reanalysis inputs.
-- [Upper Rhine Graben IWV reconstruction](https://github.com/LingkeWang1228/regional-iwv-reconstruction) — Open-access paper and links to the study’s data providers.
+- [Upper Rhine Graben IWV reconstruction](https://github.com/LingkeWang1228/regional-iwv-reconstruction) — Open-access paper, MATLAB preprocessing and an archived station-level SVR experiment.
 
 ## Technical expertise
 
