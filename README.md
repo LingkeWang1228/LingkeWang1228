@@ -27,6 +27,11 @@ I visited ETH Zurich from June to August 2026, hosted by Prof. Benedikt Soja and
 - Wang, D., Wang, L., & Kutterer, H. (2025). “An Advanced Tropospheric Delay Model Based on Gaussian Mixed Long Short-Term Memory Network.” *IEEE Transactions on Geoscience and Remote Sensing*, 63, 5800914. [Article](https://doi.org/10.1109/TGRS.2025.3549124)
 - Wang, L., & Kutterer, H. (2025). “An advanced regional integrated water vapor estimation model utilizing least squares support vector machine for the upper Rhine graben region.” *GPS Solutions*, 29, 59. [Article](https://doi.org/10.1007/s10291-024-01796-3)
 
+## Research software and data
+
+- [ERA5 integrated water vapour correction](https://github.com/LingkeWang1228/era5-water-vapor-correction) — CatBoost code, a synthetic inference example and links to observational and reanalysis inputs.
+- [Upper Rhine Graben IWV reconstruction](https://github.com/LingkeWang1228/regional-iwv-reconstruction) — Open-access paper and links to the study’s data providers.
+
 ## Technical expertise
 
 - **Scientific computing and software** — Python, MATLAB, Jupyter, NumPy, pandas, SciPy and research workflow documentation
