@@ -36,7 +36,7 @@ I visited ETH Zurich from June to August 2026, hosted by Prof. Benedikt Soja and
 ## Technical expertise
 
 - **Scientific computing and software** — Python, MATLAB, Jupyter, NumPy, pandas, SciPy and research workflow documentation
-- **Machine learning and deep learning** — CatBoost, scikit-learn, kernel methods and collaborative probabilistic sequence modelling with PyTorch
+- **Machine learning** — CatBoost, scikit-learn, kernel regression and downstream evaluation of probabilistic sequence models
 - **Atmospheric modelling** — GNSS meteorology, radiosonde profiles, integrated water vapour and ERA5
 - **Earth observation and geospatial processing** — MODIS and Fengyun product comparison, NetCDF and xarray, station-to-grid matching and spatial interpolation
 
